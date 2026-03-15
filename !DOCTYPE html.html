@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Europa Flaggen </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Die Flaggen von Europa</h1>
+    <h2>Interaktive Karte</h2>
+
+<div class="map">
+		<div class="point" style="top: 310px; left: 880px;" onclick="mapPointClicked('Kasachstan', this)"></div>
+		<div class="point" style="top: 210px; left: 680px;" onclick="mapPointClicked('Russland', this)"></div>
+		<div class="point" style="top: 300px; left: 580px;" onclick="mapPointClicked('Belarus', this)"></div>
+		<div class="point" style="top: 350px; left: 620px;" onclick="mapPointClicked('Ukraine', this)"></div>
+		<div class="point" style="top: 510px; left: 650px;" onclick="mapPointClicked('Türkei', this)"></div>
+		<div class="point" style="top: 215px; left: 540px;" onclick="mapPointClicked('Estland', this)"></div>
+		<div class="point" style="top: 250px; left: 545px;" onclick="mapPointClicked('Lettland', this)"></div>
+		<div class="point" style="top: 270px; left: 555px;" onclick="mapPointClicked('Litauen', this)"></div>
+		<div class="point" style="top: 190px; left: 550px;" onclick="mapPointClicked('Finnland', this)"></div>
+		<div class="point" style="top: 460px; left: 800px;" onclick="mapPointClicked('Armenien', this)"></div>
+		<div class="point" style="top: 450px; left: 850px;" onclick="mapPointClicked('Aserbaidschan', this)"></div>
+		<div class="point" style="top: 445px; left: 770px;" onclick="mapPointClicked('Georgien', this)"></div>
+		<div class="point" style="top: 205px; left: 480px;" onclick="mapPointClicked('Schweden', this)"></div>
+		<div class="point" style="top: 200px; left: 425px;" onclick="mapPointClicked('Norwegen', this)"></div>
+		<div class="point" style="top: 400px; left: 595px;" onclick="mapPointClicked('Moldau', this)"></div>
+		<div class="point" style="top: 430px; left: 580px;" onclick="mapPointClicked('Rumänien', this)"></div>
+		<div class="point" style="top: 477px; left: 558px;" onclick="mapPointClicked('Bulgarien', this)"></div>
+		<div class="point" style="top: 455px; left: 510px;" onclick="mapPointClicked('Serbien', this)"></div>
+		<div class="point" style="top: 583px; left: 680px;" onclick="mapPointClicked('Zypern', this)"></div>
+		<div class="point" style="top: 400px; left: 500px;" onclick="mapPointClicked('Ungarn', this)"></div>
+		<div class="point" style="top: 385px; left: 485px;" onclick="mapPointClicked('Slowakei', this)"></div>
+		<div class="point" style="top: 330px; left: 400px;" onclick="mapPointClicked('Deutschland', this)"></div>
+        <div class="point" style="top: 385px; left: 320px;" onclick="mapPointClicked('Frankreich', this)"></div>
+        <div class="point" style="top: 470px; left: 420px;" onclick="mapPointClicked('Italien', this)"></div>
+        <div class="point" style="top: 470px; left: 230px;" onclick="mapPointClicked('Spanien', this)"></div>
+        <div class="point" style="top: 310px; left: 480px;" onclick="mapPointClicked('Polen', this)"></div>
+		<div class="point" style="top: 460px; left: 165px;" onclick="mapPointClicked('Portugal', this)"></div>
+		<div class="point" style="top: 300px; left: 300px;" onclick="mapPointClicked('Vereinigtes Königreich', this)"></div>
+		<div class="point" style="top: 265px; left: 250px;" onclick="mapPointClicked('Irland', this)"></div>
+		<div class="point" style="top: 55px; left: 260px;" onclick="mapPointClicked('Island', this)"></div>
+		<div class="point" style="top: 315px; left: 360px;" onclick="mapPointClicked('Niederlande', this)"></div>
+		<div class="point" style="top: 330px; left: 350px;" onclick="mapPointClicked('Belgien', this)"></div>
+		<div class="point" style="top: 350px; left: 362px;" onclick="mapPointClicked('Luxemburg', this)"></div>
+		<div class="point" style="top: 400px; left: 375px;" onclick="mapPointClicked('Schweiz', this)"></div>
+		<div class="point" style="top: 400px; left: 440px;" onclick="mapPointClicked('Österreich', this)"></div>
+		<div class="point" style="top: 260px; left: 410px;" onclick="mapPointClicked('Dänemark', this)"></div>
+		<div class="point" style="top: 360px; left: 450px;" onclick="mapPointClicked('Tschechien', this)"></div>
+		<div class="point" style="top: 420px; left: 447px;" onclick="mapPointClicked('Slowenien', this)"></div>
+		<div class="point" style="top: 440px; left: 450px;" onclick="mapPointClicked('Kroatien', this)"></div>
+		<div class="point" style="top: 455px; left: 480px;" onclick="mapPointClicked('Bosnien und Herzegowina', this)"></div>
+		<div class="point" style="top: 475px; left: 495px;" onclick="mapPointClicked('Montenegro', this)"></div>
+		<div class="point" style="top: 505px; left: 505px;" onclick="mapPointClicked('Albanien', this)"></div>
+		<div class="point" style="top: 520px; left: 530px;" onclick="mapPointClicked('Griechenland', this)"></div>
+		<div class="point" style="top: 477px; left: 515px;" onclick="mapPointClicked('Kosovo', this)"></div>
+		<div class="point" style="top: 493px; left: 525px;" onclick="mapPointClicked('Nordmazedonien', this)"></div>
+</div>
+
+<div class="button-container">
+    <button onclick="startMapQuiz()">Karten Quiz starten</button>
+    <button onclick="stopMapQuiz()">Karten Quiz stoppen</button>
+</div>
+<h3 id="mapQuizCountry"></h3>
+<p id="mapQuizInfo"></p>
+
+<div class="flag-display">
+    <h3 id="countryName"></h3>
+    <img id="flagImage" src="" alt="">
+</div>
+	<h2>FlaggenQuiz</h2> 
+		<div class="quiz">
+        <img id="quizFlag" src="" width="150">
+
+        <br><br>
+
+        <input type="text" id="answer" placeholder="Land eingeben">
+        <button onclick="checkAnswer()">Prüfen</button>
+
+        <div class="result" id="quizResult"></div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
